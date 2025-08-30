@@ -26,3 +26,7 @@ for file in file_locations:
 
         word_count = contents.count('za ')
         print(f'Ilość słów "za " w pliku {path}: {word_count}\n')
+
+print('CHANGE HERE TO TEST GIT')
+
+print('CHANGE HERE TO TEST GIT')

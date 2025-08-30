@@ -6,3 +6,6 @@ contents = path.read_text()
 username = json.loads(contents)
 
 print(f'Witamy ponownie, {username}!')
+
+
+print('CHANGE HERE TO TEST GIT')
